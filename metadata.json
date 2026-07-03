@@ -1,0 +1,6 @@
+{
+  "name": "PepesKU Finance",
+  "description": "Aplikasi pengelola keuangan, penjualan online (Meta Ads), stok barang otomatis, dan tagihan terintegrasi real-time dengan Google Sheets untuk UMKM Pepes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
